@@ -6,7 +6,7 @@ Motif is a desktop editor for product photos, short videos and scheduled social 
 
 ## Mac preview
 
-Download the Apple Silicon ZIP from Releases and extract Motif.app. Install FFmpeg and FFprobe locally for media processing. In Video, choose **Open sample** to explore the Mơ Coffee campaign. The Mac preview is Developer ID signed and notarized.
+Download the Apple Silicon ZIP from Releases and extract Motif.app. Connect to the internet on first launch. Motif installs missing media tools and Node 24 automatically. Signing in to ChatGPT downloads the Codex CLI if needed. In Video, choose **Open sample** to explore the Mơ Coffee campaign. The Mac preview is Developer ID signed and notarized.
 
 The Windows build is pending. Direct publishing needs authorized platform accounts and service configuration. Use manual handoffs when those are unavailable.
 
