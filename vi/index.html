@@ -1,56 +1,699 @@
 <!doctype html>
-<html lang="vi"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Motif Studio · Từ ảnh sản phẩm đến bài đăng</title>
-<meta name="description" content="Thiết kế ảnh quảng cáo, dựng video ngắn, căn lời và lên lịch đăng phiên bản đã duyệt ngay trên máy tính.">
-<meta name="theme-color" content="#f9f8f2">
-<link rel="canonical" href="https://layatai.github.io/motif-studio/vi/">
-<link rel="alternate" hreflang="en" href="https://layatai.github.io/motif-studio/"><link rel="alternate" hreflang="vi" href="https://layatai.github.io/motif-studio/vi/">
-<meta property="og:title" content="Motif Studio"><meta property="og:type" content="website">
-<meta property="og:description" content="Thiết kế ảnh quảng cáo, dựng video ngắn, căn lời và lên lịch đăng phiên bản đã duyệt ngay trên máy tính."><meta property="og:image" content="https://layatai.github.io/motif-studio/assets/video.png">
-<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="preload" href="../assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=20122c3"><script defer src="../site.js?v=20122c3"></script></head>
-<body id="top">
-<header><div class="wrap head"><a class="brand" href="#top" aria-label="Motif Studio"><img width="42" height="42" src="../assets/mark.svg" alt="">Motif</a>
-<nav aria-label="Chính"><a href="#workspace">Không gian làm việc</a><a href="#sample">Chiến dịch mẫu</a><a href="#faq">Hỏi đáp</a></nav>
-<div class="headlinks"><a class="lang" lang="en" href="../">English</a><a class="release" href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0">Phiên bản<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></div></header>
-<main>
-<section class="intro">
- <div class="wrap center">
- <div class="eyebrow"><span></span>Bản xem trước cho Mac và Windows &nbsp;·&nbsp; v0.1.0</div>
- <h1>Từ ảnh sản phẩm<br>đến <em>bài đăng.</em></h1>
- <p class="lead">Thiết kế ảnh, dựng video và lên lịch đăng bài. Motif Studio giữ trọn chiến dịch trong một dự án trên máy tính.</p>
- <div class="actions"><a class="button primary" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"/></svg>Tải cho Mac</a><a class="button primary windows" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip" aria-describedby="win-note"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></svg>Tải cho Windows</a><a class="button watch" data-tour href="../assets/Meet-Motif.mp4"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke-width="1"/></svg>Xem giới thiệu 30 giây</a></div>
- <div class="platforms"><a class="requirements" href="#requirements">Mac · Apple Silicon · 16 MB</a><a id="win-note" class="requirements" href="#windows">Windows x64 · 16 MB · ZIP chưa ký số</a></div>
- </div>
- <div class="showcase wrap">
-  <div class="window"><img src="../assets/video.png" fetchpriority="high" width="2640" height="1738" alt="Dự án Mơ Coffee với dòng thời gian, khung xem trước và lời tiếng Việt"></div>
- </div>
-</section>
-<section id="workspace" class="wrap split">
- <div>
- <div class="overline">Motif Studio</div>
- <h2>Một dự án, <em>ba không gian.</em></h2>
- <div class="options"><div class="option"><button aria-expanded="true" aria-controls="copy-photo" data-img="../assets/Photo.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.6"/><path d="m4 18 7-6 4 3 3-3 3 4"/></svg><span>Thiết kế ảnh sản phẩm</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-photo" >Thêm ưu đãi, đổi màu huy hiệu hoặc ẩn một lớp. So sánh ảnh dọc, ảnh vuông và định dạng Story trước khi xuất.</p></div><div class="option"><button aria-expanded="false" aria-controls="copy-video" data-img="../assets/video.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="m3 10-1-5 17-3 1 5-17 3M7 5l4 3m2-4 4 3"/></svg><span>Dựng video theo nhạc</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-video" hidden>Sắp xếp video và ảnh trên dòng thời gian nhiều lớp. Căn thời điểm xuất hiện của từng câu hay từng từ bằng tiếng Việt hoặc tiếng Anh.</p></div><div class="option"><button aria-expanded="false" aria-controls="copy-chat" data-img="../assets/Browser.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v13H9l-5 4Z M8 9h8M8 13h6"/></svg><span>Soạn nội dung ngay trong dự án</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-chat" hidden>Đăng nhập ChatGPT qua Codex. Đọc lại câu trả lời rồi chọn nội dung bạn muốn dùng cho bài đăng.</p></div><div class="option"><button aria-expanded="false" aria-controls="copy-publish" data-img="../assets/Publish.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 11 20-9-8 20-3-9Z M11 13 22 2"/></svg><span>Giữ nguyên phiên bản đã duyệt</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-publish" hidden>Lên lịch đăng rồi tiếp tục chỉnh sửa bản nháp. Motif giữ nguyên ảnh, video và nội dung đã duyệt. Bài lỡ lịch sẽ chờ bạn xác nhận.</p></div></div>
- </div>
- <figure class="demo"><img id="screen" loading="lazy" alt="Thiết kế ảnh sản phẩm" src="../assets/Photo.png" width="2640" height="1738"></figure>
-</section>
-<section class="campaign" id="sample">
- <div class="wrap sample">
- <div class="example"><video poster="../assets/poster.jpg" preload="none" playsinline controls aria-label="Mơ Coffee · Morning Ritual" src="../assets/Morning-Ritual.mp4"></video></div>
- <div><div class="overline">Chiến dịch mẫu &nbsp; / &nbsp; Mơ Coffee</div>
- <h2>Quảng cáo cà phê <em>15 giây.</em></h2>
- <p>Xem video hoàn chỉnh ở đây. Mở dự án mẫu trong Motif để đổi mức giảm 20%, chuyển ngôn ngữ hoặc căn lại lời.</p>
- <a class="textlink" href="../assets/Morning-Ritual.jpg" target="_blank" rel="noopener">Xem ảnh cùng chiến dịch<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
- </div></div>
-</section>
-<section id="faq" class="wrap faq">
- <h2>Trước khi <em>bắt đầu.</em></h2>
- <div><details id="requirements"><summary>Tôi cần chuẩn bị gì trên máy Mac?</summary><p>Dùng máy Mac có chip Apple Silicon và macOS 14 trở lên. Kết nối Internet khi mở Motif lần đầu. Ứng dụng tự cài FFmpeg, FFprobe và Node 24 nếu máy chưa có. Sau đó bạn có thể chỉnh sửa và xuất video ngoại tuyến.</p></details><details ><summary>Bắt đầu như thế nào?</summary><p>Giải nén và mở Motif.app. Trong Video, chọn <strong>Open sample</strong> để thử dự án Mơ Coffee hoặc <strong>Import media</strong> để dùng ảnh và video của bạn. Bật Simplify để chỉnh sửa theo hướng dẫn.</p></details><details ><summary>Tôi có thể đăng lên cả năm nền tảng không?</summary><p>Bạn có thể chuẩn bị nội dung cho Facebook, Instagram, TikTok, YouTube và Zalo Official Account. Đăng trực tiếp cần tài khoản đủ điều kiện và dịch vụ đã cấu hình. Bạn cũng có thể dùng gói xuất để đăng thủ công. Hãy mở Motif trong thời gian chờ đăng bài.</p></details><details ><summary>Làm thế nào để kết nối ChatGPT?</summary><p>Khi bạn đăng nhập, Motif tự tải <a href="https://developers.openai.com/codex/cli/">Codex CLI</a> nếu cần (khoảng 160 MB). Chọn Chat → Account → Sign in → Continue in browser. Đăng nhập rồi về Motif và chọn Check account. Các công cụ phiên âm, đọc lời và tạo nhạc trên máy cần cài riêng.</p></details><details ><summary>Tôi có thể chỉnh sửa ngoại tuyến không?</summary><p>Dự án, bản xem trước và tệp xuất được lưu trên máy tính. Bạn có thể chỉnh sửa ngoại tuyến sau khi cài công cụ xử lý. ChatGPT và mạng xã hội cần kết nối Internet. AI trên máy cần mô hình tương thích.</p></details><details id="windows"><summary>Cách chạy Motif trên Windows?</summary><p>Tải <a href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip">bản ZIP cho Windows x64</a>. Giải nén toàn bộ thư mục và mở <strong>Motif.exe</strong>. Giữ thư mục <code>nsh</code> bên cạnh tệp này. Kết nối Internet khi chạy lần đầu.</p><p>Cả hai bản Windows đều chưa được ký số. Windows có thể hiển thị cảnh báo. <a href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.msix">Bản MSIX chưa ký số</a> dành cho việc kiểm thử gói cài đặt. Hãy chọn bản ZIP để sử dụng.</p></details></div>
-</section>
-<section class="last wrap center"><img src="../assets/mark.svg" width="76" height="76" alt=""><h2>Thử dự án <em>Mơ Coffee.</em></h2><div class="actions"><a class="button primary" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"/></svg>Tải cho Mac</a><a class="button primary windows" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip" aria-describedby="win-note"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></svg>Tải cho Windows</a></div><div class="platforms"><a class="requirements" href="#requirements">Mac · Apple Silicon · 16 MB</a><a class="requirements" href="#windows">Windows x64 · 16 MB · ZIP chưa ký số</a></div></section>
-</main>
-<footer class="wrap"><a class="brand" href="#top" aria-label="Motif Studio"><img width="42" height="42" src="../assets/mark.svg" alt="">Motif</a><span>Motif Studio · 0.1.0</span><a href="https://github.com/layatai/motif-studio">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></footer>
-<dialog aria-label="Xem giới thiệu 30 giây"><div class="movie"><button class="close" aria-label="Đóng video"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button><video playsinline controls preload="none" src="../assets/Meet-Motif.mp4" aria-label="Xem giới thiệu 30 giây"></video></div></dialog>
-</body></html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>
+      Motif Studio · Biên tập nội dung mạng xã hội trên Mac và Windows
+    </title>
+    <meta
+      name="description"
+      content="Từ ảnh và video sản phẩm, thiết kế bài đăng, căn lời tiếng Việt hoặc tiếng Anh và lên lịch đăng trên Mac hoặc Windows với Motif Studio."
+    />
+    <meta name="theme-color" content="#f9f8f2" />
+    <link rel="canonical" href="https://layatai.github.io/motif-studio/vi/" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://layatai.github.io/motif-studio/"
+    />
+    <link
+      rel="alternate"
+      hreflang="vi"
+      href="https://layatai.github.io/motif-studio/vi/"
+    />
+    <meta property="og:title" content="Motif Studio" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Từ ảnh và video sản phẩm, thiết kế bài đăng, căn lời tiếng Việt hoặc tiếng Anh và lên lịch đăng trên Mac hoặc Windows với Motif Studio."
+    />
+    <meta
+      property="og:image"
+      content="https://layatai.github.io/motif-studio/assets/video.png"
+    />
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../style.css?v=20122c3-2" />
+    <script defer src="../site.js?v=20122c3-2"></script>
+  </head>
+  <body id="top">
+    <header class="wrap">
+      <a class="brand" href="#top" aria-label="Motif Studio"
+        ><img width="42" height="42" src="../assets/mark.svg" alt="" />Motif</a
+      >
+      <nav aria-label="Menu chính">
+        <a href="#workspace">Tính năng</a><a href="#sample">Dự án mẫu</a
+        ><a href="#faq">Hỏi đáp</a>
+      </nav>
+      <div class="links">
+        <a class="language" href="../" lang="en"
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18z"
+            /></svg
+          >English</a
+        ><a class="navcta" href="#download"
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4" /></svg
+          >Tải về</a
+        >
+      </div>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <div class="pitch">
+          <a
+            class="release"
+            href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0"
+            ><i></i>Bản xem trước · v0.1.0
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+          <h1>Từ ảnh sản phẩm<br />đến <em>bài đăng.</em></h1>
+          <p>
+            Biến ảnh và video sản phẩm thành quảng cáo ngắn. Căn thời gian cho
+            phụ đề và lên lịch cho bản đã duyệt ngay trong một ứng dụng.
+          </p>
+          <div class="actions">
+            <div>
+              <a
+                class="button primary"
+                aria-describedby="mac-top"
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"
+                  /></svg
+                >Tải cho Mac</a
+              ><a href="#requirements" id="mac-top" class="note"
+                >Apple Silicon · 16 MB</a
+              >
+            </div>
+            <div>
+              <a
+                class="button primary windows"
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip"
+                aria-describedby="win-top"
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"
+                  /></svg
+                >Tải cho Windows</a
+              ><a href="#windows" class="note" id="win-top"
+                >x64 · 16 MB · ZIP chưa ký số</a
+              >
+            </div>
+          </div>
+          <a class="tour" href="../assets/Meet-Motif.mp4" data-tour
+            ><svg
+              class="icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 4l13 8-13 8Z" /></svg
+            >Xem giới thiệu 30 giây</a
+          >
+        </div>
+        <div class="visual">
+          <div class="player">
+            <div class="bar">
+              <img src="../assets/mark.svg" width="26" height="26" alt="" />Mơ
+              Coffee <span aria-hidden="true">/</span> Morning Ritual
+              <small>16:9</small>
+            </div>
+            <video
+              id="sample-movie"
+              src="../assets/Morning-Ritual.mp4"
+              poster="../assets/poster.jpg"
+              aria-label="Quảng cáo mẫu Mơ Coffee"
+              preload="none"
+              playsinline
+              controls
+            ></video>
+            <div class="transport" hidden>
+              <button
+                id="play"
+                aria-label="Phát video mẫu"
+                data-play="Phát video mẫu"
+                data-pause="Tạm dừng video"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 4l13 8-13 8Z" /></svg
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M8 5v14M16 5v14" />
+                </svg>
+              </button>
+              <span class="counter" id="time" aria-live="off">0:00</span
+              ><span>/ 0:15</span>
+              <button
+                id="sound"
+                aria-label="Tắt tiếng"
+                data-muted="Bật tiếng"
+                data-sound="Tắt tiếng"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"
+                  /></svg
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5" />
+                </svg>
+              </button>
+              <button id="full" aria-label="Toàn màn hình">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" />
+                </svg>
+              </button>
+            </div>
+            <div class="timeline" hidden>
+              <input
+                type="range"
+                aria-label="Tua video mẫu"
+                min="0"
+                max="15"
+                step="0.05"
+                value="0"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap networks">
+        <span>Soạn bài cho</span> <b>Facebook</b><b>Instagram</b><b>TikTok</b
+        ><b>YouTube</b><b>Zalo OA</b>
+      </div>
+      <section id="workspace" class="wrap studio">
+        <div class="heading">
+          <div>
+            <div class="over">Khám phá Motif</div>
+            <h2>Một dự án. <em>Ba không gian.</em></h2>
+          </div>
+          <p>
+            Chuyển giữa Ảnh, Video và Đăng bài. Mở thêm khung trò chuyện để soạn
+            lời cho bài đăng.
+          </p>
+        </div>
+        <div class="tourbox">
+          <div class="rail">
+            <div class="options" role="group" aria-label="Khám phá Motif">
+              <button
+                type="button"
+                data-img="../assets/Photo.png"
+                data-alt="Thiết kế ảnh sản phẩm"
+                aria-controls="step-0"
+                aria-pressed="true"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="8" cy="9" r="1.6" />
+                  <path d="m4 18 7-6 4 3 3-3 3 4" /></svg
+                >Ảnh</button
+              ><button
+                type="button"
+                data-img="../assets/video.png"
+                data-alt="Dựng video theo nhạc"
+                aria-controls="step-1"
+                aria-pressed="false"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="9" width="18" height="12" rx="2" />
+                  <path d="m3 10-1-5 17-3 1 5-17 3M7 5l4 3m2-4 4 3" /></svg
+                >Video</button
+              ><button
+                type="button"
+                data-img="../assets/Browser.png"
+                data-alt="Soạn nội dung ngay trong dự án"
+                aria-controls="step-2"
+                aria-pressed="false"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 4h16v13H9l-5 4Z M8 9h8M8 13h6" /></svg
+                >Trò chuyện</button
+              ><button
+                type="button"
+                data-img="../assets/Publish.png"
+                data-alt="Giữ nguyên phiên bản đã duyệt"
+                aria-controls="step-3"
+                aria-pressed="false"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m2 11 20-9-8 20-3-9Z M11 13 22 2" /></svg
+                >Đăng bài
+              </button>
+            </div>
+            <div class="explain" aria-live="polite">
+              <div id="step-0">
+                <h3>Thiết kế ảnh sản phẩm</h3>
+                <p>
+                  Thêm ưu đãi, đổi màu huy hiệu hoặc ẩn một lớp. So sánh ảnh
+                  dọc, ảnh vuông và định dạng Story trước khi xuất.
+                </p>
+              </div>
+              <div id="step-1" hidden>
+                <h3>Dựng video theo nhạc</h3>
+                <p>
+                  Sắp xếp video và ảnh trên dòng thời gian nhiều lớp. Căn thời
+                  điểm xuất hiện của từng câu hay từng từ bằng tiếng Việt hoặc
+                  tiếng Anh.
+                </p>
+              </div>
+              <div id="step-2" hidden>
+                <h3>Soạn nội dung ngay trong dự án</h3>
+                <p>
+                  Đăng nhập ChatGPT qua Codex. Đọc lại câu trả lời rồi chọn nội
+                  dung bạn muốn dùng cho bài đăng.
+                </p>
+              </div>
+              <div id="step-3" hidden>
+                <h3>Giữ nguyên phiên bản đã duyệt</h3>
+                <p>
+                  Lên lịch đăng rồi tiếp tục chỉnh sửa bản nháp. Motif giữ
+                  nguyên ảnh, video và nội dung đã duyệt. Bài lỡ lịch sẽ chờ bạn
+                  xác nhận.
+                </p>
+              </div>
+            </div>
+          </div>
+          <a
+            href="../assets/Photo.png"
+            class="screen"
+            target="_blank"
+            rel="noopener"
+            ><img
+              width="2640"
+              height="1738"
+              id="screen"
+              src="../assets/Photo.png"
+              loading="lazy"
+              alt="Không gian chỉnh ảnh"
+            /><span
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+              >Phóng to</span
+            ></a
+          >
+        </div>
+      </section>
+      <section id="sample">
+        <div class="wrap project">
+          <a
+            class="poster"
+            href="../assets/Morning-Ritual.jpg"
+            target="_blank"
+            rel="noopener"
+            ><img
+              width="1080"
+              height="1350"
+              loading="lazy"
+              src="../assets/Morning-Ritual.jpg"
+              alt="Ảnh quảng cáo Mơ Coffee giảm 20%"
+          /></a>
+          <div>
+            <div class="over">Dự án mẫu có sẵn · Mơ Coffee</div>
+            <h2>Tự tay chỉnh sửa <em>chiến dịch mẫu.</em></h2>
+            <p>
+              Mở dự án đã tạo nên video quảng cáo 15 giây ở đầu trang. Đổi mức
+              giảm giá, căn lại lời bài hát hoặc chuyển giữa tiếng Việt và tiếng
+              Anh.
+            </p>
+            <ol>
+              <li>Chọn <strong>Video → Open sample</strong> trong Motif.</li>
+              <li>
+                Bật <strong>Simplify</strong> để chỉnh sửa theo hướng dẫn.
+              </li>
+              <li>
+                Đổi mức giảm giá trong <strong>Photo</strong> rồi xuất ảnh.
+              </li>
+            </ol>
+            <div class="inline">
+              <a class="tour" href="../assets/Meet-Motif.mp4" data-tour
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 4l13 8-13 8Z" /></svg
+                >Xem giới thiệu 30 giây</a
+              ><a
+                class="artlink"
+                target="_blank"
+                rel="noopener"
+                href="../assets/Morning-Ritual.jpg"
+                >Xem ảnh<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="wrap faq">
+        <div>
+          <div class="over">Hỏi đáp</div>
+          <h2>Trước khi <em>bắt đầu.</em></h2>
+        </div>
+        <div>
+          <details id="requirements">
+            <summary>Cài Motif trên Mac như thế nào?</summary>
+            <p>
+              Dùng máy Mac có chip Apple Silicon chạy macOS 14 trở lên. Giải nén
+              tệp ZIP và chuyển <strong>Motif.app</strong> vào thư mục
+              Applications. Ứng dụng đã được ký số và được Apple xác thực.
+            </p>
+          </details>
+          <details id="windows">
+            <summary>Cách chạy Motif trên Windows?</summary>
+            <p>
+              Tải
+              <a
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip"
+                >bản ZIP cho Windows x64</a
+              >. Giải nén toàn bộ thư mục và mở <strong>Motif.exe</strong>. Giữ
+              thư mục <code>nsh</code> bên cạnh tệp này. Kết nối Internet khi
+              chạy lần đầu.
+            </p>
+            <p>
+              Cả hai bản Windows đều chưa được ký số. Windows có thể hiển thị
+              cảnh báo.
+              <a
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.msix"
+                >Bản MSIX chưa ký số</a
+              >
+              dành cho việc kiểm thử gói cài đặt. Hãy chọn bản ZIP để sử dụng.
+            </p>
+          </details>
+          <details>
+            <summary>Lần đầu mở Motif cần chuẩn bị gì?</summary>
+            <p>
+              Kết nối Internet để Motif tự cài FFmpeg, FFprobe và Node 24 nếu
+              máy chưa có. Chọn <strong>Video → Open sample</strong> để mở dự án
+              Mơ Coffee hoặc nhấn dấu cộng trong thư viện để thêm tệp của bạn.
+            </p>
+          </details>
+          <details>
+            <summary>Tôi có thể đăng lên cả năm nền tảng không?</summary>
+            <p>
+              Bạn có thể chuẩn bị nội dung cho Facebook, Instagram, TikTok,
+              YouTube và Zalo Official Account. Đăng trực tiếp cần tài khoản đủ
+              điều kiện và dịch vụ đã cấu hình. Bạn cũng có thể dùng gói xuất để
+              đăng thủ công. Hãy mở Motif trong thời gian chờ đăng bài.
+            </p>
+          </details>
+          <details>
+            <summary>Nếu máy đang ngủ khi đến giờ đăng thì sao?</summary>
+            <p>
+              Lịch đăng chạy trên máy của bạn. Hãy mở Motif và giữ máy hoạt
+              động. Nếu lỡ giờ, bạn có thể xem lại bài và xác nhận bước tiếp
+              theo. Motif giữ nguyên nội dung và tệp đã duyệt ngay cả khi bạn
+              chỉnh sửa dự án sau đó.
+            </p>
+          </details>
+          <details>
+            <summary>Làm thế nào để kết nối ChatGPT?</summary>
+            <p>
+              Khi bạn đăng nhập, Motif tự tải
+              <a href="https://developers.openai.com/codex/cli/">Codex CLI</a>
+              nếu cần (khoảng 160 MB). Chọn Chat → Account → Sign in → Continue
+              in browser. Đăng nhập rồi về Motif và chọn Check account. Các công
+              cụ phiên âm, đọc lời và tạo nhạc trên máy cần cài riêng.
+            </p>
+          </details>
+          <details>
+            <summary>Tôi có thể chỉnh sửa ngoại tuyến không?</summary>
+            <p>
+              Dự án, bản xem trước và tệp xuất được lưu trên máy tính. Bạn có
+              thể chỉnh sửa ngoại tuyến sau khi cài công cụ xử lý. ChatGPT và
+              mạng xã hội cần kết nối Internet. AI trên máy cần mô hình tương
+              thích.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="download" class="wrap closing">
+        <img src="../assets/mark.svg" width="64" height="64" alt="" />
+        <h2>Dùng thử <em>Motif Studio.</em></h2>
+        <div class="actions">
+          <div>
+            <a
+              class="button primary"
+              aria-describedby="mac-bottom"
+              href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  fill="currentColor"
+                  stroke="none"
+                  d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"
+                /></svg
+              >Tải cho Mac</a
+            ><a href="#requirements" id="mac-bottom" class="note"
+              >Apple Silicon · 16 MB</a
+            >
+          </div>
+          <div>
+            <a
+              class="button primary windows"
+              href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip"
+              aria-describedby="win-bottom"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"
+                /></svg
+              >Tải cho Windows</a
+            ><a href="#windows" class="note" id="win-bottom"
+              >x64 · 16 MB · ZIP chưa ký số</a
+            >
+          </div>
+        </div>
+        <a
+          class="artlink"
+          href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0"
+          >Ghi chú phiên bản và mã kiểm tra<svg
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg
+        ></a>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#top" aria-label="Motif Studio"
+        ><img width="42" height="42" src="../assets/mark.svg" alt="" />Motif</a
+      ><span>Motif Studio · 0.1.0</span
+      ><a
+        class="artlink"
+        href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0"
+        >GitHub Releases
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 19 19 5M6 5h13v13" /></svg
+      ></a>
+    </footer>
+    <dialog aria-label="Giới thiệu Motif Studio">
+      <button class="close" aria-label="Đóng">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 5l14 14M5 19 19 5" />
+        </svg></button
+      ><video
+        preload="none"
+        playsinline
+        controls
+        src="../assets/Meet-Motif.mp4"
+      ></video>
+    </dialog>
+  </body>
+</html>

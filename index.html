@@ -1,56 +1,699 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Motif Studio · From product shot to social post</title>
-<meta name="description" content="Turn product photos into campaign artwork and short videos. Time captions, prepare posts and schedule approved versions on your computer.">
-<meta name="theme-color" content="#f9f8f2">
-<link rel="canonical" href="https://layatai.github.io/motif-studio/">
-<link rel="alternate" hreflang="en" href="https://layatai.github.io/motif-studio/"><link rel="alternate" hreflang="vi" href="https://layatai.github.io/motif-studio/vi/">
-<meta property="og:title" content="Motif Studio"><meta property="og:type" content="website">
-<meta property="og:description" content="Turn product photos into campaign artwork and short videos. Time captions, prepare posts and schedule approved versions on your computer."><meta property="og:image" content="https://layatai.github.io/motif-studio/assets/video.png">
-<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20122c3"><script defer src="site.js?v=20122c3"></script></head>
-<body id="top">
-<header><div class="wrap head"><a class="brand" href="#top" aria-label="Motif Studio"><img width="42" height="42" src="assets/mark.svg" alt="">Motif</a>
-<nav aria-label="Main"><a href="#workspace">Workspaces</a><a href="#sample">Sample campaign</a><a href="#faq">FAQ</a></nav>
-<div class="headlinks"><a class="lang" lang="vi" href="vi/">Tiếng Việt</a><a class="release" href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0">Releases<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></div></header>
-<main>
-<section class="intro">
- <div class="wrap center">
- <div class="eyebrow"><span></span>Mac &amp; Windows preview &nbsp;·&nbsp; v0.1.0</div>
- <h1>From product shot<br>to <em>social post.</em></h1>
- <p class="lead">Design the artwork, cut a video and schedule your posts. Motif Studio keeps the whole campaign together on your computer.</p>
- <div class="actions"><a class="button primary" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"/></svg>Download for Mac</a><a class="button primary windows" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip" aria-describedby="win-note"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></svg>Download for Windows</a><a class="button watch" data-tour href="assets/Meet-Motif.mp4"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke-width="1"/></svg>Watch the 30s tour</a></div>
- <div class="platforms"><a class="requirements" href="#requirements">Mac · Apple Silicon · 16 MB</a><a id="win-note" class="requirements" href="#windows">Windows x64 · 16 MB · Unsigned ZIP</a></div>
- </div>
- <div class="showcase wrap">
-  <div class="window"><img src="assets/video.png" fetchpriority="high" width="2640" height="1738" alt="Motif editing Mơ Coffee with a filmstrip, preview and Vietnamese lyric timing"></div>
- </div>
-</section>
-<section id="workspace" class="wrap split">
- <div>
- <div class="overline">Motif Studio</div>
- <h2>One project, <em>three workspaces.</em></h2>
- <div class="options"><div class="option"><button aria-expanded="true" aria-controls="copy-photo" data-img="assets/Photo.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.6"/><path d="m4 18 7-6 4 3 3-3 3 4"/></svg><span>Style your product photo</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-photo" >Add an offer, change its color or hide a layer. Compare portrait, square and story sizes before you export.</p></div><div class="option"><button aria-expanded="false" aria-controls="copy-video" data-img="assets/video.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="m3 10-1-5 17-3 1 5-17 3M7 5l4 3m2-4 4 3"/></svg><span>Cut a video to the music</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-video" hidden>Arrange clips and stills on a multitrack timeline. Adjust the timing of a line or a single word in English or Vietnamese.</p></div><div class="option"><button aria-expanded="false" aria-controls="copy-chat" data-img="assets/Browser.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v13H9l-5 4Z M8 9h8M8 13h6"/></svg><span>Write the caption in context</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-chat" hidden>Sign in to ChatGPT through Codex. Review the response and choose whether to use it as your caption.</p></div><div class="option"><button aria-expanded="false" aria-controls="copy-publish" data-img="assets/Publish.png"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 11 20-9-8 20-3-9Z M11 13 22 2"/></svg><span>Keep the approved version</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><p id="copy-publish" hidden>Schedule a post, then keep editing the draft. Motif keeps the approved media and caption together. Missed posts wait for confirmation.</p></div></div>
- </div>
- <figure class="demo"><img id="screen" loading="lazy" alt="Style your product photo" src="assets/Photo.png" width="2640" height="1738"></figure>
-</section>
-<section class="campaign" id="sample">
- <div class="wrap sample">
- <div class="example"><video poster="assets/poster.jpg" preload="none" playsinline controls aria-label="Mơ Coffee · Morning Ritual" src="assets/Morning-Ritual.mp4"></video></div>
- <div><div class="overline">Sample campaign &nbsp; / &nbsp; Mơ Coffee</div>
- <h2>A coffee ad in <em>15 seconds.</em></h2>
- <p>Play the finished ad here. Then open the sample project in Motif to change the 20% offer, switch languages or retime a lyric.</p>
- <a class="textlink" href="assets/Morning-Ritual.jpg" target="_blank" rel="noopener">View the matching photo<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
- </div></div>
-</section>
-<section id="faq" class="wrap faq">
- <h2>Before you <em>start.</em></h2>
- <div><details id="requirements"><summary>What do I need on my Mac?</summary><p>Use a Mac with Apple Silicon running macOS 14 or later. Connect to the internet the first time you open Motif. It installs missing copies of FFmpeg, FFprobe and Node 24 automatically. You can edit and export offline after setup.</p></details><details ><summary>How do I get started?</summary><p>Unzip the download and open Motif.app. In Video, choose <strong>Open sample</strong> to try Mơ Coffee, or <strong>Import media</strong> for your own project. Turn on Simplify for guided editing.</p></details><details ><summary>Can I post to all five platforms?</summary><p>Prepare files and copy for Facebook, Instagram, TikTok, YouTube and Zalo Official Accounts. Direct publishing requires eligible accounts and a configured service. Otherwise, use the manual package to finish on each platform. Keep Motif running for local schedules.</p></details><details ><summary>How do I connect ChatGPT?</summary><p>Motif downloads the <a href="https://developers.openai.com/codex/cli/">Codex CLI</a> when you sign in if needed (about 160 MB). Open Chat → Account → Sign in → Continue in browser. After signing in, return to Motif and choose Check account. Local transcription, speech and music tools need separate setup.</p></details><details ><summary>Can I edit offline?</summary><p>Projects, previews and exports stay on your computer. Editing works offline with the required media tools. ChatGPT and social networks need an internet connection. Optional local AI features need compatible models.</p></details><details id="windows"><summary>How do I run Motif on Windows?</summary><p>Download the <a href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip">portable ZIP for Windows x64</a>. Extract the entire folder and open <strong>Motif.exe</strong>. Keep the <code>nsh</code> folder beside it. Connect to the internet for first-time setup.</p><p>Both Windows builds are unsigned previews. Windows may show a warning. The <a href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.msix">unsigned MSIX</a> is for packaging tests. For everyday use, choose the ZIP.</p></details></div>
-</section>
-<section class="last wrap center"><img src="assets/mark.svg" width="76" height="76" alt=""><h2>Try the Mơ Coffee <em>project.</em></h2><div class="actions"><a class="button primary" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"/></svg>Download for Mac</a><a class="button primary windows" href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip" aria-describedby="win-note"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></svg>Download for Windows</a></div><div class="platforms"><a class="requirements" href="#requirements">Mac · Apple Silicon · 16 MB</a><a class="requirements" href="#windows">Windows x64 · 16 MB · Unsigned ZIP</a></div></section>
-</main>
-<footer class="wrap"><a class="brand" href="#top" aria-label="Motif Studio"><img width="42" height="42" src="assets/mark.svg" alt="">Motif</a><span>Motif Studio · 0.1.0</span><a href="https://github.com/layatai/motif-studio">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></footer>
-<dialog aria-label="Watch the 30s tour"><div class="movie"><button class="close" aria-label="Close tour"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button><video playsinline controls preload="none" src="assets/Meet-Motif.mp4" aria-label="Watch the 30s tour"></video></div></dialog>
-</body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Motif Studio · Social content editor for Mac and Windows</title>
+    <meta
+      name="description"
+      content="Make social posts from product photos and clips on Mac or Windows. Edit images, time English and Vietnamese lyrics, and schedule approved posts in Motif Studio."
+    />
+    <meta name="theme-color" content="#f9f8f2" />
+    <link rel="canonical" href="https://layatai.github.io/motif-studio/" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://layatai.github.io/motif-studio/"
+    />
+    <link
+      rel="alternate"
+      hreflang="vi"
+      href="https://layatai.github.io/motif-studio/vi/"
+    />
+    <meta property="og:title" content="Motif Studio" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Make social posts from product photos and clips on Mac or Windows. Edit images, time English and Vietnamese lyrics, and schedule approved posts in Motif Studio."
+    />
+    <meta
+      property="og:image"
+      content="https://layatai.github.io/motif-studio/assets/video.png"
+    />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css?v=20122c3-2" />
+    <script defer src="site.js?v=20122c3-2"></script>
+  </head>
+  <body id="top">
+    <header class="wrap">
+      <a class="brand" href="#top" aria-label="Motif Studio"
+        ><img width="42" height="42" src="assets/mark.svg" alt="" />Motif</a
+      >
+      <nav aria-label="Main">
+        <a href="#workspace">Studio</a><a href="#sample">Sample project</a
+        ><a href="#faq">FAQ</a>
+      </nav>
+      <div class="links">
+        <a class="language" href="vi/" lang="vi"
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18z"
+            /></svg
+          >Tiếng Việt</a
+        ><a class="navcta" href="#download"
+          ><svg
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4" /></svg
+          >Download</a
+        >
+      </div>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <div class="pitch">
+          <a
+            class="release"
+            href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0"
+            ><i></i>Desktop preview · v0.1.0
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+          <h1>From product shot<br />to <em>social post.</em></h1>
+          <p>
+            Turn your product photos and clips into a short ad. Add timed
+            captions and schedule the version you approve, all in one desktop
+            app.
+          </p>
+          <div class="actions">
+            <div>
+              <a
+                class="button primary"
+                aria-describedby="mac-top"
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"
+                  /></svg
+                >Download for Mac</a
+              ><a href="#requirements" id="mac-top" class="note"
+                >Apple Silicon · 16 MB</a
+              >
+            </div>
+            <div>
+              <a
+                class="button primary windows"
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip"
+                aria-describedby="win-top"
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"
+                  /></svg
+                >Download for Windows</a
+              ><a href="#windows" class="note" id="win-top"
+                >x64 · 16 MB · Unsigned ZIP</a
+              >
+            </div>
+          </div>
+          <a class="tour" href="assets/Meet-Motif.mp4" data-tour
+            ><svg
+              class="icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 4l13 8-13 8Z" /></svg
+            >Watch the 30-second tour</a
+          >
+        </div>
+        <div class="visual">
+          <div class="player">
+            <div class="bar">
+              <img src="assets/mark.svg" width="26" height="26" alt="" />Mơ
+              Coffee <span aria-hidden="true">/</span> Morning Ritual
+              <small>16:9</small>
+            </div>
+            <video
+              id="sample-movie"
+              src="assets/Morning-Ritual.mp4"
+              poster="assets/poster.jpg"
+              aria-label="Mơ Coffee sample ad"
+              preload="none"
+              playsinline
+              controls
+            ></video>
+            <div class="transport" hidden>
+              <button
+                id="play"
+                aria-label="Play sample"
+                data-play="Play sample"
+                data-pause="Pause sample"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 4l13 8-13 8Z" /></svg
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M8 5v14M16 5v14" />
+                </svg>
+              </button>
+              <span class="counter" id="time" aria-live="off">0:00</span
+              ><span>/ 0:15</span>
+              <button
+                id="sound"
+                aria-label="Mute"
+                data-muted="Unmute"
+                data-sound="Mute"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"
+                  /></svg
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5" />
+                </svg>
+              </button>
+              <button id="full" aria-label="Full screen">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" />
+                </svg>
+              </button>
+            </div>
+            <div class="timeline" hidden>
+              <input
+                type="range"
+                aria-label="Seek in sample ad"
+                min="0"
+                max="15"
+                step="0.05"
+                value="0"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap networks">
+        <span>Prepare posts for</span> <b>Facebook</b><b>Instagram</b
+        ><b>TikTok</b><b>YouTube</b><b>Zalo OA</b>
+      </div>
+      <section id="workspace" class="wrap studio">
+        <div class="heading">
+          <div>
+            <div class="over">Inside Motif</div>
+            <h2>One project. <em>Three workspaces.</em></h2>
+          </div>
+          <p>
+            Switch between Photo, Video and Publish. Open Chat alongside your
+            work whenever you need a caption.
+          </p>
+        </div>
+        <div class="tourbox">
+          <div class="rail">
+            <div class="options" role="group" aria-label="Explore Motif">
+              <button
+                type="button"
+                data-img="assets/Photo.png"
+                data-alt="Style your product photo"
+                aria-controls="step-0"
+                aria-pressed="true"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <circle cx="8" cy="9" r="1.6" />
+                  <path d="m4 18 7-6 4 3 3-3 3 4" /></svg
+                >Photo</button
+              ><button
+                type="button"
+                data-img="assets/video.png"
+                data-alt="Cut a video to the music"
+                aria-controls="step-1"
+                aria-pressed="false"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="9" width="18" height="12" rx="2" />
+                  <path d="m3 10-1-5 17-3 1 5-17 3M7 5l4 3m2-4 4 3" /></svg
+                >Video</button
+              ><button
+                type="button"
+                data-img="assets/Browser.png"
+                data-alt="Write the caption in context"
+                aria-controls="step-2"
+                aria-pressed="false"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 4h16v13H9l-5 4Z M8 9h8M8 13h6" /></svg
+                >Chat</button
+              ><button
+                type="button"
+                data-img="assets/Publish.png"
+                data-alt="Keep the approved version"
+                aria-controls="step-3"
+                aria-pressed="false"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m2 11 20-9-8 20-3-9Z M11 13 22 2" /></svg
+                >Publish
+              </button>
+            </div>
+            <div class="explain" aria-live="polite">
+              <div id="step-0">
+                <h3>Style your product photo</h3>
+                <p>
+                  Add an offer, change its color or hide a layer. Compare
+                  portrait, square and story sizes before you export.
+                </p>
+              </div>
+              <div id="step-1" hidden>
+                <h3>Cut a video to the music</h3>
+                <p>
+                  Arrange clips and stills on a multitrack timeline. Adjust the
+                  timing of a line or a single word in English or Vietnamese.
+                </p>
+              </div>
+              <div id="step-2" hidden>
+                <h3>Write the caption in context</h3>
+                <p>
+                  Sign in to ChatGPT through Codex. Review the response and
+                  choose whether to use it as your caption.
+                </p>
+              </div>
+              <div id="step-3" hidden>
+                <h3>Keep the approved version</h3>
+                <p>
+                  Schedule a post, then keep editing the draft. Motif keeps the
+                  approved media and caption together. Missed posts wait for
+                  confirmation.
+                </p>
+              </div>
+            </div>
+          </div>
+          <a
+            href="assets/Photo.png"
+            class="screen"
+            target="_blank"
+            rel="noopener"
+            ><img
+              width="2640"
+              height="1738"
+              id="screen"
+              src="assets/Photo.png"
+              loading="lazy"
+              alt="Photo workspace"
+            /><span
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+              >Enlarge</span
+            ></a
+          >
+        </div>
+      </section>
+      <section id="sample">
+        <div class="wrap project">
+          <a
+            class="poster"
+            href="assets/Morning-Ritual.jpg"
+            target="_blank"
+            rel="noopener"
+            ><img
+              width="1080"
+              height="1350"
+              loading="lazy"
+              src="assets/Morning-Ritual.jpg"
+              alt="Mơ Coffee portrait ad with a 20% offer"
+          /></a>
+          <div>
+            <div class="over">Included sample project · Mơ Coffee</div>
+            <h2>Make the campaign <em>your own.</em></h2>
+            <p>
+              Open the same project that produced the 15-second ad above. Try a
+              new offer, retime a lyric or switch between English and
+              Vietnamese.
+            </p>
+            <ol>
+              <li>Choose <strong>Video → Open sample</strong> in Motif.</li>
+              <li>Turn on <strong>Simplify</strong> for guided controls.</li>
+              <li>
+                Change the discount in <strong>Photo</strong> and export your
+                design.
+              </li>
+            </ol>
+            <div class="inline">
+              <a class="tour" href="assets/Meet-Motif.mp4" data-tour
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 4l13 8-13 8Z" /></svg
+                >Watch the 30-second tour</a
+              ><a
+                class="artlink"
+                target="_blank"
+                rel="noopener"
+                href="assets/Morning-Ritual.jpg"
+                >View the photo<svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="wrap faq">
+        <div>
+          <div class="over">Questions</div>
+          <h2>Before you <em>start.</em></h2>
+        </div>
+        <div>
+          <details id="requirements">
+            <summary>How do I install Motif on a Mac?</summary>
+            <p>
+              Use a Mac with Apple Silicon and macOS 14 or later. Extract the
+              ZIP and move <strong>Motif.app</strong> to Applications. The Mac
+              app has a Developer ID signature and Apple notarization.
+            </p>
+          </details>
+          <details id="windows">
+            <summary>How do I run Motif on Windows?</summary>
+            <p>
+              Download the
+              <a
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip"
+                >portable ZIP for Windows x64</a
+              >. Extract the entire folder and open <strong>Motif.exe</strong>.
+              Keep the <code>nsh</code> folder beside it. Connect to the
+              internet for first-time setup.
+            </p>
+            <p>
+              Both Windows builds are unsigned previews. Windows may show a
+              warning. The
+              <a
+                href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.msix"
+                >unsigned MSIX</a
+              >
+              is for packaging tests. For everyday use, choose the ZIP.
+            </p>
+          </details>
+          <details>
+            <summary>What happens on first launch?</summary>
+            <p>
+              Connect to the internet so Motif can install FFmpeg, FFprobe and
+              Node 24 if they’re missing. Choose
+              <strong>Video → Open sample</strong> to explore Mơ Coffee, or use
+              the plus button in the media library to add your own files.
+            </p>
+          </details>
+          <details>
+            <summary>Can I post to all five platforms?</summary>
+            <p>
+              Prepare files and copy for Facebook, Instagram, TikTok, YouTube
+              and Zalo Official Accounts. Direct publishing requires eligible
+              accounts and a configured service. Otherwise, use the manual
+              package to finish on each platform. Keep Motif running for local
+              schedules.
+            </p>
+          </details>
+          <details>
+            <summary>What if my computer is asleep when a post is due?</summary>
+            <p>
+              The scheduler runs on your computer. Keep Motif open and your
+              computer awake. If you miss a time, review the post and confirm
+              what to do next. Motif keeps the media and caption you approved,
+              even if you edit the project later.
+            </p>
+          </details>
+          <details>
+            <summary>How do I connect ChatGPT?</summary>
+            <p>
+              Motif downloads the
+              <a href="https://developers.openai.com/codex/cli/">Codex CLI</a>
+              when you sign in if needed (about 160 MB). Open Chat → Account →
+              Sign in → Continue in browser. After signing in, return to Motif
+              and choose Check account. Local transcription, speech and music
+              tools need separate setup.
+            </p>
+          </details>
+          <details>
+            <summary>Can I edit offline?</summary>
+            <p>
+              Projects, previews and exports stay on your computer. Editing
+              works offline with the required media tools. ChatGPT and social
+              networks need an internet connection. Optional local AI features
+              need compatible models.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="download" class="wrap closing">
+        <img src="assets/mark.svg" width="64" height="64" alt="" />
+        <h2>Try <em>Motif Studio.</em></h2>
+        <div class="actions">
+          <div>
+            <a
+              class="button primary"
+              aria-describedby="mac-bottom"
+              href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-20122c3.zip"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  fill="currentColor"
+                  stroke="none"
+                  d="M17.1 12.4c.04 3.37 3 4.49 3.04 4.51-.03.08-.47 1.6-1.56 3.17-.94 1.36-1.92 2.72-3.46 2.75-1.51.03-2-.89-3.73-.89-1.72 0-2.26.86-3.69.92-1.48.06-2.61-1.47-3.56-2.82C2.19 17.26.72 12.18 2.72 8.71c.99-1.72 2.76-2.81 4.69-2.84 1.47-.03 2.86.99 3.76.99.9 0 2.58-1.23 4.36-1.05.74.03 2.82.3 4.15 2.22-.1.07-2.47 1.45-2.58 4.37zM14.63 4.13C15.42 3.17 15.96 1.84 15.82.5c-1.16.05-2.57.78-3.39 1.73-.74.85-1.4 2.22-1.23 3.52 1.29.1 2.62-.66 3.43-1.62z"
+                /></svg
+              >Download for Mac</a
+            ><a href="#requirements" id="mac-bottom" class="note"
+              >Apple Silicon · 16 MB</a
+            >
+          </div>
+          <div>
+            <a
+              class="button primary windows"
+              href="https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip"
+              aria-describedby="win-bottom"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"
+                /></svg
+              >Download for Windows</a
+            ><a href="#windows" class="note" id="win-bottom"
+              >x64 · 16 MB · Unsigned ZIP</a
+            >
+          </div>
+        </div>
+        <a
+          class="artlink"
+          href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0"
+          >Release notes and checksums<svg
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg
+        ></a>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#top" aria-label="Motif Studio"
+        ><img width="42" height="42" src="assets/mark.svg" alt="" />Motif</a
+      ><span>Motif Studio · 0.1.0</span
+      ><a
+        class="artlink"
+        href="https://github.com/layatai/motif-studio/releases/tag/v0.1.0"
+        >GitHub Releases
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 19 19 5M6 5h13v13" /></svg
+      ></a>
+    </footer>
+    <dialog aria-label="Motif Studio tour">
+      <button class="close" aria-label="Close">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 5l14 14M5 19 19 5" />
+        </svg></button
+      ><video
+        preload="none"
+        playsinline
+        controls
+        src="assets/Meet-Motif.mp4"
+      ></video>
+    </dialog>
+  </body>
+</html>
