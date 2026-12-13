@@ -23,3 +23,13 @@ for(const button of options)button.addEventListener('click',()=>{
  screenImage.alt=button.textContent.trim();
 });
 
+
+function showRequirements(){
+  const section=document.getElementById(location.hash.slice(1));
+  if(section instanceof HTMLDetailsElement) section.open=true;
+}
+window.addEventListener('hashchange',showRequirements);
+document.querySelectorAll('.platforms a').forEach(link=>link.addEventListener('click',()=>{
+  document.getElementById(link.hash.slice(1)).open=true;
+}));
+showRequirements();
