@@ -6,11 +6,11 @@ Motif is a desktop editor for product photos, short videos and scheduled social 
 
 ## Windows x64 preview
 
-Download the [portable ZIP](https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.zip), extract the entire folder and launch **Motif.exe**. Keep the adjacent nsh folder. Both Windows builds are unsigned. The [MSIX](https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-20122c3-UNSIGNED.msix) is intended for packaging tests.
+Download the [portable ZIP](https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-edb847a-UNSIGNED.zip), extract the entire folder and launch **Motif.exe**. Keep the adjacent nsh folder. Both Windows builds are unsigned. The [MSIX](https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-Windows-x64-edb847a-UNSIGNED.msix) is intended for packaging tests.
 
 ## Mac preview
 
-Download the Apple Silicon ZIP from Releases and extract Motif.app. Connect to the internet on first launch. Motif installs missing media tools and Node 24 automatically. Signing in to ChatGPT downloads the Codex CLI if needed. In Video, choose **Open sample** to explore the Mơ Coffee campaign. The Mac preview is Developer ID signed and notarized.
+Download the [Apple Silicon ZIP](https://github.com/layatai/motif-studio/releases/download/v0.1.0/Motif-macOS-Apple-Silicon-edb847a.zip) and extract Motif.app. Connect to the internet on first launch. Motif installs missing media tools and Node 24 automatically. Signing in to ChatGPT downloads the Codex CLI if needed. In Video, choose **Open sample** to explore the Mơ Coffee campaign. The Mac preview is Developer ID signed and notarized.
 
 Direct publishing needs authorized platform accounts and service configuration. Use manual handoffs when those are unavailable.
 
