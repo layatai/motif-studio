@@ -1035,3 +1035,5 @@ dialog video {
 .closing .artlink {
   width: fit-content;
 }
+
+.motion-demo { display: inline-block; margin-top: 10px; color: #17624d; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
